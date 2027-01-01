@@ -12,7 +12,7 @@
     "dist": "npm run zasoby && electron-builder --mac --dir"
   },
   "devDependencies": {
-    "@fontsource/eb-garamond": "5.3.0",
+    "@fontsource/eb-garamond": "6.0.1",
     "@fontsource/patrick-hand": "5.3.0",
     "electron": "45.3.2",
     "electron-builder": "26.18.0",
